@@ -209,10 +209,6 @@ const Protected = () => {
       label: "System",
       hint: "Help and config",
       items: [
-        can("settings", "view") && {
-          label: "Mini Web",
-          to: "/admin/mini-web"
-        },
         can("settings", "edit") && {
           label: "Settings",
           to: "/admin/settings/generic"
